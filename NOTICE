@@ -1,0 +1,14 @@
+aliyun-api-gateway-python
+Copyright 2020-2026 Sampson Luo
+
+This product includes software derived from Alibaba Cloud's
+"api-gateway-demo-sign-python" project:
+Copyright 1999-2015 Alibaba Group Holding Ltd.
+
+This product also derives from the community packaging work in
+"coco369/aliyun-api-gateway-python" by Wang Haifei.
+
+The original and derivative works are licensed under the Apache License,
+Version 2.0. Significant changes in this distribution include a Python 3.10+
+typed API, deterministic request serialization, verified TLS, structured error
+handling, modern packaging, compatibility shims, and automated tests.

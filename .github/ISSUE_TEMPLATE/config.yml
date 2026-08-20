@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Alibaba Cloud product support
+    url: https://www.alibabacloud.com/help/en/support
+    about: Use official support for gateway service incidents or account-specific issues.

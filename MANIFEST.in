@@ -1,0 +1,13 @@
+include CHANGELOG.md
+include CONTRIBUTING.md
+include LICENSE
+include MIGRATION.md
+include NOTICE
+include README.md
+include RELEASING.md
+include SECURITY.md
+include pyproject.toml
+include .editorconfig
+include .gitattributes
+recursive-include .github *.yml
+recursive-include tests *.py

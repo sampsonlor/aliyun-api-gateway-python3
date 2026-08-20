@@ -1,0 +1,48 @@
+name: Bug report
+description: Report a reproducible defect without including credentials or customer data.
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Never include APP Keys, APP Secrets, internal hosts, signed production requests,
+        or customer data. Rotate any credential that has already been exposed.
+  - type: input
+    id: version
+    attributes:
+      label: Package version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: python
+    attributes:
+      label: Python version
+      placeholder: "3.14.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: api
+    attributes:
+      label: API surface
+      options:
+        - Modern aliyun_api_gateway API
+        - aliyun.api compatibility API
+        - com.aliyun compatibility API
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Use placeholder credentials, a fake host, and synthetic data.
+      render: python
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
